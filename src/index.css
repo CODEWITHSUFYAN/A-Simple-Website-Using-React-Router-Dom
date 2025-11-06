@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+nav {
+  display: flex;
+  width: 100%;
+  height: 100px;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  background-color: bisque;
+  box-shadow: 10px 13px 56px 1px rgba(0,0,0,0.78);
+}
+
+.nav-Link {
+  text-decoration: none;
+  color: #000;
+  font-weight: bolder;
+  font-size: 22px;
+}
+
+.nav-Link:hover {
+  color: #0077cc;
+}
+
+
+.home {
+  text-align: center;
+  padding: 80px 20px;
+  font-family: "Arial", sans-serif;
+  background-color: #f9fafc;
+  min-height: 80vh;
+}
+
+.home h1 {
+  font-size: 2.5rem;
+  color: #0077cc;
+  margin-bottom: 20px;
+}
+
+.home p {
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.home-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #0077cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #005fa3;
+}
+
+
+.notfound {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  font-family: "Poppins", sans-serif;
+}
+
+.notfound-card {
+  text-align: center;
+  background: #fff;
+  padding: 50px 70px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.notfound-card:hover {
+  transform: translateY(-5px);
+}
+
+.notfound-card h1 {
+  font-size: 80px;
+  color: #0984e3;
+  margin-bottom: 10px;
+}
+
+.notfound-card h2 {
+  font-size: 24px;
+  color: #2d3436;
+  margin-bottom: 10px;
+}
+
+.notfound-card p {
+  font-size: 16px;
+  color: #636e72;
+  margin-bottom: 25px;
+}
+
+.home-btn {
+  display: inline-block;
+  background: #0984e3;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.home-btn:hover {
+  background: #74b9ff;
+}
+
+.about {
+  text-align: center;
+  padding: 50px;
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fc;
+  min-height: 80vh;
+}
+
+.about h1 {
+  color: #0984e3;
+  margin-bottom: 20px;
+}
+
+.about p {
+  color: #2d3436;
+  font-size: 18px;
+}
+
+
+.contact {
+  text-align: center;
+  padding: 50px;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  min-height: 80vh;
+}
+
+.contact h1 {
+  color: #6c5ce7;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  color: #2d3436;
+  font-size: 18px;
+}
+
+
+
